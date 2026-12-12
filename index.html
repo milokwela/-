@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEINE STARTEN — Minecraft сервер</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><rect width='8' height='8' fill='%23200'/><rect x='1' y='1' width='6' height='6' fill='%23e11'/><rect x='3' y='3' width='2' height='2' fill='%23000'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="embers"></canvas>
+<main>
+  <h1 class="glitch" data-text="MEINE&#10;STARTEN">MEINE
+STARTEN</h1>
+  <div class="slabs"></div>
+  <p class="open">ОТКРЫЛСЯ &gt;</p>
+  <p class="sub">Minecraft <b>1.26.3</b> · Fabric</p>
+
+  <section class="card status" id="statusCard">
+    <div class="icon" id="icon"><i></i><i></i><i></i></div>
+    <div>
+      <div class="state" id="state">Не проверено</div>
+      <div class="info" id="info">Нажми «Проверить»</div>
+    </div>
+  </section>
+  <div class="row">
+    <button class="btn" id="checkBtn">⟳ Проверить сервер</button>
+    <button class="btn alt" id="notifyBtn">🔔 Сообщить, когда включится</button>
+  </div>
+  <p class="hint" id="hint"></p>
+
+  <section class="card">
+    <h2>Адрес сервера</h2>
+    <div class="ip" data-copy="meinestarten.mooo.com"><span>Основной</span><b>meinestarten.mooo.com</b><em>копировать</em></div>
+    <div class="ip" data-copy="217.106.106.111:25565"><span>Резервный IP</span><b>217.106.106.111:25565</b><em>копировать</em></div>
+    <div class="ip" data-copy="217.106.106.111:36769"><span>Доп. порты</span><b>36769 · 36770 · 36771</b><em>копировать :36769</em></div>
+  </section>
+
+  <section class="card links">
+    <h2>Ссылки</h2>
+    <a class="btn" href="https://t.me/igromany26" target="_blank" rel="noopener">✈ Telegram @igromany26</a>
+    <a class="btn alt" href="https://discord.gg/5uNBSSZ9g" target="_blank" rel="noopener">💬 Discord</a>
+  </section>
+  <footer>Единственный новостной канал — @igromany26 (Игроманы 26)</footer>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
